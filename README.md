@@ -44,6 +44,7 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 |*Live Health Checks*|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
 |*.NET WebRTC*|A .NET library for WebRTC, enabling real-time (audio and video) communication in your web applications. Blazor, Angular & React clients.|[Browse](https://github.com/VeritasSoftware/WebRTC)|
 |*OnTheFlySettings*|A .NET library to update your API/App config settings on-the-fly, at runtime, without needing a restart! Zero downtime!|[Browse](https://github.com/VeritasSoftware/OnTheFlySettings)|
+|*Distributed Web Architecture*|DWA is a high-performance design pattern that separates the API web server from heavy backend request processing, maximizing throughput, scalability, and fault tolerance.|[Browse](https://github.com/VeritasSoftware/DistributedWeb)|
 
 ||**My TypeScript open-source projects**||
 |---------------------------|---|---|
