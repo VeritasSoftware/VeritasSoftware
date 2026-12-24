@@ -37,10 +37,7 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/groovy/groovy-original.svg" width="150" height="150" alt="docker" style="vertical-align:top; margin:4px"/>|<ul><li>My project [**ts-sync-request**](https://github.com/VeritasSoftware/ts-sync-request) is getting 200+ K downloads/year on NPM.</li><li>The library has crossed [1 million total downloads](https://npm-stat.com/charts.html?package=ts-sync-request&from=2019-01-01) on NPM.</li><li>[![NPM Downloads](/assets/NPM.png)](https://npm-stat.com/charts.html?package=ts-sync-request&from=2019-01-01)</li></ul>|
 
 ```math
-$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
-```
-```python
-$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
+$${\color{green}*AspNetCore.ApiGateway*}$$
 ```
 
 ||**My .NET open-source projects**||
