@@ -36,7 +36,11 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/groovy/groovy-original.svg" width="150" height="150" alt="docker" style="vertical-align:top; margin:4px"/>|<ul><li>My project [**Live Health Checks**](https://github.com/VeritasSoftware/LiveHealthChecks) was [on-boarded](https://github.com/dotnet-foundation/projects/issues/368) by the .NET Foundation.</li><li>The Foundation endorsed it on their [social media channels](https://www.linkedin.com/feed/update/urn:li:activity:7503084254835253248-F84g/) as an innovative system.</li><li>[![.NET Foundation endorsement](/assets/LiveHealthChecks.png)](https://www.linkedin.com/posts/dotnetfoundation_livehealthchecks-innovative-system-for-activity-7503084254835253248-F84g/)</li></ul>|
 |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/groovy/groovy-original.svg" width="150" height="150" alt="docker" style="vertical-align:top; margin:4px"/>|<ul><li>My project [**ts-sync-request**](https://github.com/VeritasSoftware/ts-sync-request) is getting 200+ K downloads/year on NPM.</li><li>The library has crossed [1 million total downloads](https://npm-stat.com/charts.html?package=ts-sync-request&from=2019-01-01) on NPM.</li><li>[![NPM Downloads](/assets/NPM.png)](https://npm-stat.com/charts.html?package=ts-sync-request&from=2019-01-01)</li></ul>|
 
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
 @@ This text is purple @@
+```
 
 ||**My .NET open-source projects**||
 |---------------------------|----|---|
