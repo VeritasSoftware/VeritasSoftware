@@ -48,7 +48,7 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 
 ||**My TypeScript open-source projects**||
 |---------------------------|---|---|
-|$\color{green}{\textit{ts-sync-request}}$|Synchronous http service in TypeScript|[Browse](https://github.com/VeritasSoftware/ts-sync-request)|
+|$\textcolor{red}{\textbf{\textit{ts-sync-request}}}$|Synchronous http service in TypeScript|[Browse](https://github.com/VeritasSoftware/ts-sync-request)|
 |$\color{green}{ts.validator.fluent}$|TypeScript based generic validation framework library|[Browse](https://github.com/VeritasSoftware/ts.validator)|
 |$\color{green}{ts-generic-collections-linq}$|TypeScript library provides generic, strongly-typed, queryable collections library|[Browse](https://github.com/VeritasSoftware/ts-generic-collections)|
 
