@@ -44,9 +44,47 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 $${\color{green}\Large AspNetCore.ApiGateway}$$
 ```
 
+
+| Concept | Formula |
+| :--- | :--- |
+| Standard inline | $E = mc^2$ |
+| Display-style in table | $\displaystyle \sum_{i=1}^{n} i = \frac{n(n+1)}{2}$ |
+| Escaped dollar syntax | $`a^2 + b^2 = c^2`$ |
+
+
+<table>
+<tr>
+    <td> **My .NET open-source projects** </td>
+</tr>
+    <tr>
+        <td>
+        ```math
+        $${\color{green}\Large AspNetCore.ApiGateway}$$
+        ```
+        </td>
+        <td>
+        Asp Net Core Api Gateway Framework
+        </td>
+        <td>
+        [Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)
+        </td>
+    </tr>
+    <tr>
+        <td>
+        </td>
+        <td>
+        </td>
+        <td>
+        </td>
+    </tr>
+</table>
+
+
 ||**My .NET open-source projects**||
 |---------------------------|----|---|
-|\textcolor{green}\Large AspNetCore.ApiGateway}|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
+| ```math
+$${\color{green}\Large AspNetCore.ApiGateway}$$
+``` |Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
 |${\color{green}*Intellectus AI Agent Framework*}$|A framework & MCP Server for creating intelligent AI Agents using OpenAI LLMs.|[Browse](https://github.com/VeritasSoftware/AgentFramework)|
 |${\color{green}*Website AI Assistant*}$| AI Assistant built using ML .NET, Microsoft's machine learning platform, to help visitors to your website, narrow down which of the offered products or services suits their needs.|[Browse](https://github.com/VeritasSoftware/WebsiteAIAssistant)|
 |${\color{green}*Live Health Checks*}$|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
