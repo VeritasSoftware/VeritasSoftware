@@ -1,7 +1,3 @@
-\documentclass{article}
-\usepackage[dvipsnames]{xcolor}
-\begin{document}
-
 <h1 align="center">Hi there, I'm Shantanu 👋</h1>
 
 I'm a Full Stack .NET software engineer.
@@ -59,39 +55,9 @@ $${\color{green}\Large AspNetCore.ApiGateway}$$
 | Custom Hex color | $\color{#2ea043}{\displaystyle \sum_{i=1}^{n} i = \frac{n(n+1)}{2}}$ |
 
 
-<table>
-<tr>
-    <td> **My .NET open-source projects** </td>
-</tr>
-    <tr>
-        <td>
-        ```math
-        $${\color{green}\Large AspNetCore.ApiGateway}$$
-        ```
-        </td>
-        <td>
-        Asp Net Core Api Gateway Framework
-        </td>
-        <td>
-        [Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)
-        </td>
-    </tr>
-    <tr>
-        <td>
-        </td>
-        <td>
-        </td>
-        <td>
-        </td>
-    </tr>
-</table>
-
-
 ||**My .NET open-source projects**||
 |---------------------------|----|---|
-| ```math
-$${\color{green}\Large AspNetCore.ApiGateway}$$
-``` |Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
+|$\color{red}{AspNetCore.ApiGateway}$|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
 |${\color{green}*Intellectus AI Agent Framework*}$|A framework & MCP Server for creating intelligent AI Agents using OpenAI LLMs.|[Browse](https://github.com/VeritasSoftware/AgentFramework)|
 |${\color{green}*Website AI Assistant*}$| AI Assistant built using ML .NET, Microsoft's machine learning platform, to help visitors to your website, narrow down which of the offered products or services suits their needs.|[Browse](https://github.com/VeritasSoftware/WebsiteAIAssistant)|
 |${\color{green}*Live Health Checks*}$|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
@@ -134,5 +100,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-\end{document}
