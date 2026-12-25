@@ -38,7 +38,7 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 
 ||**My .NET open-source projects**||
 |---------------------------|----|---|
-|$\color{green}\pmb{\text{AspNetCore.ApiGateway}}$|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
+|$\color{green}\pmb{AspNetCore.ApiGateway}$|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
 |$\color{green}\pmb{Intellectus \space AI \space Agent \space Framework}$|A framework & MCP Server for creating intelligent AI Agents using OpenAI LLMs.|[Browse](https://github.com/VeritasSoftware/AgentFramework)|
 |$\color{green}\pmb{Website \space AI \space Assistant}$| AI Assistant built using ML .NET, Microsoft's machine learning platform, to help visitors to your website, narrow down which of the offered products or services suits their needs.|[Browse](https://github.com/VeritasSoftware/WebsiteAIAssistant)|
 |$\color{green}\pmb{Live \space Health \space Checks}$|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
@@ -48,21 +48,21 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 
 ||**My TypeScript open-source projects**||
 |---------------------------|---|---|
-|$\color{green}\pmb{\text{ts-sync-request}}$|Synchronous http service in TypeScript|[Browse](https://github.com/VeritasSoftware/ts-sync-request)|
-|$\color{green}{ts.validator.fluent}$|TypeScript based generic validation framework library|[Browse](https://github.com/VeritasSoftware/ts.validator)|
-|$\color{green}{ts-generic-collections-linq}$|TypeScript library provides generic, strongly-typed, queryable collections library|[Browse](https://github.com/VeritasSoftware/ts-generic-collections)|
+|$\textcolor{#2ea043}{\boldsymbol{\mathit{ts\text{-}sync\text{-}request}}}$|Synchronous http service in TypeScript|[Browse](https://github.com/VeritasSoftware/ts-sync-request)|
+|$\color{green}\pmb{ts.validator.fluent}$|TypeScript based generic validation framework library|[Browse](https://github.com/VeritasSoftware/ts.validator)|
+|$\color{green}\pmb{ts-generic-collections-linq}$|TypeScript library provides generic, strongly-typed, queryable collections library|[Browse](https://github.com/VeritasSoftware/ts-generic-collections)|
 
 ||**My latest work**||
 |:---:|---|------|
-|$\color{green}{MyPasswordStrength}$|  .NET library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation)|
-|$\color{green}{MyPasswordStrength.Blazor}$|  Blazor library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/MyPasswordStrength.Blazor)|
-|$\color{green}{MyPasswordStrength.NET.MAUI}$|  .NET MAUI library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/MyPasswordStrength.NET.MAUI)|
-|$\color{green}{ts-my-password-strength}$| TypeScript library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/ts-my-password-strength)|
-|$\color{green}{angular-my-password-strength}$| Angular library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/angular-my-password-strength)|
-|$\color{green}{react-my-password-strength}$| ReactJS library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/react-my-password-strength)|
-|$\color{green}{Subscribe Notify pattern}$| Angular pattern that greatly simplifies dealing with Observables (HttpClient) in your component. |[Browse](https://github.com/VeritasSoftware/NotificationService)|
-|$\color{green}{my-angular-animation}$| Angular library provides commonly used animations. Also, you can run your custom industry standard animations too.|[Browse](https://github.com/VeritasSoftware/my-angular-animation-project)|
-|$\color{green}{MyBlazorAnimation}$| Blazor library provides commonly used animations. Also, you can run your custom industry standard animations too.|[Browse](https://github.com/VeritasSoftware/MyBlazorAnimation)|
+|$\color{green}\pmb{MyPasswordStrength}$|  .NET library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation)|
+|$\color{green}\pmb{MyPasswordStrength.Blazor}$|  Blazor library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/MyPasswordStrength.Blazor)|
+|$\color{green}\pmb{MyPasswordStrength.NET.MAUI}$|  .NET MAUI library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/MyPasswordStrength.NET.MAUI)|
+|$\color{green}\pmb{ts-my-password-strength}$| TypeScript library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/ts-my-password-strength)|
+|$\color{green}\pmb{angular-my-password-strength}$| Angular library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/angular-my-password-strength)|
+|$\color{green}\pmb{react-my-password-strength}$| ReactJS library to define your password strength complexity requirements with ease. Uses Regular Expressions.|[Browse](https://github.com/VeritasSoftware/PasswordStrengthDataAnnotation/tree/master/react-my-password-strength)|
+|$\color{green}\pmb{Subscribe Notify pattern}$| Angular pattern that greatly simplifies dealing with Observables (HttpClient) in your component. |[Browse](https://github.com/VeritasSoftware/NotificationService)|
+|$\color{green}\pmb{my-angular-animation}$| Angular library provides commonly used animations. Also, you can run your custom industry standard animations too.|[Browse](https://github.com/VeritasSoftware/my-angular-animation-project)|
+|$\color{green}\pmb{MyBlazorAnimation}$| Blazor library provides commonly used animations. Also, you can run your custom industry standard animations too.|[Browse](https://github.com/VeritasSoftware/MyBlazorAnimation)|
  
             
 
