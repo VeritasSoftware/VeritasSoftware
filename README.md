@@ -57,13 +57,13 @@ $${\color{green}\Large AspNetCore.ApiGateway}$$
 
 ||**My .NET open-source projects**||
 |---------------------------|----|---|
-|$\color{red}{AspNetCore.ApiGateway}$|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
-|${\color{green}*Intellectus AI Agent Framework*}$|A framework & MCP Server for creating intelligent AI Agents using OpenAI LLMs.|[Browse](https://github.com/VeritasSoftware/AgentFramework)|
-|${\color{green}*Website AI Assistant*}$| AI Assistant built using ML .NET, Microsoft's machine learning platform, to help visitors to your website, narrow down which of the offered products or services suits their needs.|[Browse](https://github.com/VeritasSoftware/WebsiteAIAssistant)|
-|${\color{green}*Live Health Checks*}$|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
-|${\color{green}*.NET WebRTC*}$|A .NET library for WebRTC, enabling real-time (audio and video) communication in your web applications. Blazor, Angular & React clients.|[Browse](https://github.com/VeritasSoftware/WebRTC)|
-|${\color{green}*OnTheFlySettings*}$|A .NET library to update your API/App config settings on-the-fly, at runtime, without needing a restart! Zero downtime!|[Browse](https://github.com/VeritasSoftware/OnTheFlySettings)|
-|${\color{green}*Distributed Web Architecture*}$|DWA is a high-performance design pattern that separates the API web server from heavy backend request processing, maximizing throughput, scalability, and fault tolerance.|[Browse](https://github.com/VeritasSoftware/DistributedWeb)|
+|$\color{green}{AspNetCore.ApiGateway}$|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
+|$\color{green}{Intellectus AI Agent Framework}$|A framework & MCP Server for creating intelligent AI Agents using OpenAI LLMs.|[Browse](https://github.com/VeritasSoftware/AgentFramework)|
+|$\color{green}{Website AI Assistant}$| AI Assistant built using ML .NET, Microsoft's machine learning platform, to help visitors to your website, narrow down which of the offered products or services suits their needs.|[Browse](https://github.com/VeritasSoftware/WebsiteAIAssistant)|
+|$\color{green}{Live Health Checks}$|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
+|$\color{green}{.NET WebRTC}$|A .NET library for WebRTC, enabling real-time (audio and video) communication in your web applications. Blazor, Angular & React clients.|[Browse](https://github.com/VeritasSoftware/WebRTC)|
+|$\color{green}{OnTheFlySettings}$|A .NET library to update your API/App config settings on-the-fly, at runtime, without needing a restart! Zero downtime!|[Browse](https://github.com/VeritasSoftware/OnTheFlySettings)|
+|$\color{green}{Distributed Web Architecture}$|DWA is a high-performance design pattern that separates the API web server from heavy backend request processing, maximizing throughput, scalability, and fault tolerance.|[Browse](https://github.com/VeritasSoftware/DistributedWeb)|
 
 ||**My TypeScript open-source projects**||
 |---------------------------|---|---|
