@@ -38,17 +38,17 @@ I am a member of the [**.NET Foundation**](https://github.com/dotnet-foundation)
 
 ||**My .NET open-source projects**||
 |---------------------------|----|---|
-|$\color{green}{AspNetCore.ApiGateway}$|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
-|$\color{green}{Intellectus \space AI \space Agent \space Framework}$|A framework & MCP Server for creating intelligent AI Agents using OpenAI LLMs.|[Browse](https://github.com/VeritasSoftware/AgentFramework)|
-|$\color{green}{Website \space AI \space Assistant}$| AI Assistant built using ML .NET, Microsoft's machine learning platform, to help visitors to your website, narrow down which of the offered products or services suits their needs.|[Browse](https://github.com/VeritasSoftware/WebsiteAIAssistant)|
-|$\color{green}{Live \space Health \space Checks}$|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
-|$\color{green}{\.NET \space WebRTC}$|A .NET library for WebRTC, enabling real-time (audio and video) communication in your web applications. Blazor, Angular & React clients.|[Browse](https://github.com/VeritasSoftware/WebRTC)|
-|$\color{green}{OnTheFlySettings}$|A .NET library to update your API/App config settings on-the-fly, at runtime, without needing a restart! Zero downtime!|[Browse](https://github.com/VeritasSoftware/OnTheFlySettings)|
-|$\color{green}{Distributed \space Web \space Architecture}$|DWA is a high-performance design pattern that separates the API web server from heavy backend request processing, maximizing throughput, scalability, and fault tolerance.|[Browse](https://github.com/VeritasSoftware/DistributedWeb)|
+|$\color{green}\pmb{\text{AspNetCore.ApiGateway}}$|Asp Net Core Api Gateway Framework|[Browse](https://github.com/VeritasSoftware/AspNetCore.ApiGateway)|
+|$\color{green}\pmb{Intellectus \space AI \space Agent \space Framework}$|A framework & MCP Server for creating intelligent AI Agents using OpenAI LLMs.|[Browse](https://github.com/VeritasSoftware/AgentFramework)|
+|$\color{green}\pmb{Website \space AI \space Assistant}$| AI Assistant built using ML .NET, Microsoft's machine learning platform, to help visitors to your website, narrow down which of the offered products or services suits their needs.|[Browse](https://github.com/VeritasSoftware/WebsiteAIAssistant)|
+|$\color{green}\pmb{Live \space Health \space Checks}$|Real-Time Api Health Check Monitoring system|[Browse](https://github.com/VeritasSoftware/LiveHealthChecks)|
+|$\color{green}\pmb{\.NET \space WebRTC}$|A .NET library for WebRTC, enabling real-time (audio and video) communication in your web applications. Blazor, Angular & React clients.|[Browse](https://github.com/VeritasSoftware/WebRTC)|
+|$\color{green}\pmb{OnTheFlySettings}$|A .NET library to update your API/App config settings on-the-fly, at runtime, without needing a restart! Zero downtime!|[Browse](https://github.com/VeritasSoftware/OnTheFlySettings)|
+|$\color{green}\pmb{Distributed \space Web \space Architecture}$|DWA is a high-performance design pattern that separates the API web server from heavy backend request processing, maximizing throughput, scalability, and fault tolerance.|[Browse](https://github.com/VeritasSoftware/DistributedWeb)|
 
 ||**My TypeScript open-source projects**||
 |---------------------------|---|---|
-|$\textcolor{#2ea043}{\textit{\pmb{ts}\pmb{-}\pmb{sync}\pmb{-}\pmb{request}}}$|Synchronous http service in TypeScript|[Browse](https://github.com/VeritasSoftware/ts-sync-request)|
+|$\color{green}\pmb{\text{ts-sync-request}}$|Synchronous http service in TypeScript|[Browse](https://github.com/VeritasSoftware/ts-sync-request)|
 |$\color{green}{ts.validator.fluent}$|TypeScript based generic validation framework library|[Browse](https://github.com/VeritasSoftware/ts.validator)|
 |$\color{green}{ts-generic-collections-linq}$|TypeScript library provides generic, strongly-typed, queryable collections library|[Browse](https://github.com/VeritasSoftware/ts-generic-collections)|
 
