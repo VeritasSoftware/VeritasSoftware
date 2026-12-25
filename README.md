@@ -52,6 +52,13 @@ $${\color{green}\Large AspNetCore.ApiGateway}$$
 | Escaped dollar syntax | $`a^2 + b^2 = c^2`$ |
 
 
+| Status / Concept | Colored Inline Formula |
+| :--- | :--- |
+| Standard named color | $\color{red}{E = mc^2}$ |
+| Partial coloring | $a^2 + \textcolor{blue}{b^2} = c^2$ |
+| Custom Hex color | $\color{#2ea043}{\displaystyle \sum_{i=1}^{n} i = \frac{n(n+1)}{2}}$ |
+
+
 <table>
 <tr>
     <td> **My .NET open-source projects** </td>
